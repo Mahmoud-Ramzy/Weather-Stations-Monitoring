@@ -191,17 +191,6 @@ Weather-Stations-Monitoring
 
 ---
 
-# 📷 Screenshots
-
-- Kibana Dashboard
-- Docker Containers
-- Kubernetes Pods
-- JFR Analysis
-- Parquet Files
-- BitCask Storage
-
----
-
 # 🚀 Getting Started
 
 ```bash
